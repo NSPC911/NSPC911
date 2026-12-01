@@ -8,16 +8,16 @@ I'm currently away from GitHub (hopefully) for the next 1.5 months. I will be ba
 
 #### My recently committed repositories!
 
-- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (today)
 - [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (today)
-- [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (1 day ago)
-- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (2 days ago)
-- [NSPC911/le-bucket](https://github.com/NSPC911/le-bucket) - A bunch of scoop apps that I thought to add but dunno which bucket to add (4 days ago)
+- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (1 day ago)
+- [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (2 days ago)
+- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (3 days ago)
+- [NSPC911/le-bucket](https://github.com/NSPC911/le-bucket) - A bunch of scoop apps that I thought to add but dunno which bucket to add (5 days ago)
 
 #### My recent Pull Requests!
 
-- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (2 days ago)
-- [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (5 days ago)
+- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (3 days ago)
+- [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (6 days ago)
 - [feat: snap to screen](https://github.com/niri-wm/niri/pull/4843) on [niri-wm/niri](https://github.com/niri-wm/niri) (1 week ago)
 
 #### You can find me in these places!
