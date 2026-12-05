@@ -9,14 +9,14 @@ I'm currently away from GitHub (hopefully) for the next 1.5 months. I will be ba
 #### My recently committed repositories!
 
 - [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (today)
-- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (2 days ago)
-- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (4 days ago)
-- [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (5 days ago)
-- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (6 days ago)
+- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (3 days ago)
+- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (5 days ago)
+- [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (6 days ago)
+- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (1 week ago)
 
 #### My recent Pull Requests!
 
-- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (6 days ago)
+- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (1 week ago)
 - [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (1 week ago)
 - [feat: snap to screen](https://github.com/niri-wm/niri/pull/4843) on [niri-wm/niri](https://github.com/niri-wm/niri) (2 weeks ago)
 
