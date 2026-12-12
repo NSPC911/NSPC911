@@ -6,15 +6,15 @@ I am proficient in Python, HTML, CSS and JS
 
 #### My recently committed repositories!
 
-- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (3 days ago)
-- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (3 days ago)
+- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (4 days ago)
+- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (4 days ago)
 - [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (1 week ago)
 - [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (1 week ago)
-- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (1 week ago)
+- [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (2 weeks ago)
 
 #### My recent Pull Requests!
 
-- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (1 week ago)
+- [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (2 weeks ago)
 - [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (2 weeks ago)
 - [feat: snap to screen](https://github.com/niri-wm/niri/pull/4843) on [niri-wm/niri](https://github.com/niri-wm/niri) (3 weeks ago)
 
