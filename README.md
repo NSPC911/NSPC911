@@ -15,7 +15,7 @@ I am proficient in Python, HTML, CSS and JS
 #### My recent Pull Requests!
 
 - [feat: use dbus-fast on linux for flatpak apps](https://github.com/NSPC911/rovr/pull/387) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (2 weeks ago)
-- [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (2 weeks ago)
+- [feat(preview): add video preview with ffmpeg](https://github.com/NSPC911/rovr/pull/386) on [NSPC911/rovr](https://github.com/NSPC911/rovr) (3 weeks ago)
 - [feat: snap to screen](https://github.com/niri-wm/niri/pull/4843) on [niri-wm/niri](https://github.com/niri-wm/niri) (3 weeks ago)
 
 #### You can find me in these places!
