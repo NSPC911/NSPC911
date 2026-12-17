@@ -6,7 +6,7 @@ I am proficient in Python, HTML, CSS and JS
 
 #### My recently committed repositories!
 
-- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (today)
+- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (1 day ago)
 - [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (1 week ago)
 - [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Windows 11 and Linux dotfiles (2 weeks ago)
 - [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (2 weeks ago)
