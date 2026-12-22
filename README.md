@@ -6,9 +6,9 @@ I am proficient in Python, HTML, CSS and JS
 
 #### My recently committed repositories!
 
-- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Linux and Windows 11 dotfiles (2 days ago)
-- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (3 days ago)
-- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (5 days ago)
+- [NSPC911/dotfiles](https://github.com/NSPC911/dotfiles) - My extensive Linux and Windows 11 dotfiles (3 days ago)
+- [NSPC911/rovr](https://github.com/NSPC911/rovr) - a stylish, batteries-included terminal file manager. (4 days ago)
+- [NSPC911/aoc](https://github.com/NSPC911/aoc) - advent of code solutions ig (6 days ago)
 - [NSPC911/nspc911.github.io](https://github.com/NSPC911/nspc911.github.io) - woah cool site (3 weeks ago)
 - [NSPC911/multiarchive](https://github.com/NSPC911/multiarchive) - A high level implementation to open any archive files. (3 weeks ago)
 
