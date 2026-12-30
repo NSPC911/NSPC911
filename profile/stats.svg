@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">NSPC911's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 521, Total Commits  : 7861, Total PRs: 230, Total Issues: 146, Contributed to (last year): 36</desc>
+        <desc id="descId">Total Stars Earned: 521, Total Commits  : 7867, Total PRs: 230, Total Issues: 146, Contributed to (last year): 35</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 14.090795023212698;
+        stroke-dashoffset: 14.090047257155204;
       }
     }
   
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >36</text>
+      >35</text>
     </g>
   </g>
     </svg>
